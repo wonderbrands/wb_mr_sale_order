@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_inherit_mr_wms" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.mr.wms</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='payment_term_id']" position="after">
+                <field name="data_mr_wms"
+                       groups="!wb_mr_sale_order.group_mr_wms_manager"
+                       readonly="1"/>
+
+                <field name="data_mr_wms"
+                       groups="wb_mr_sale_order.group_mr_wms_manager"
+                       attrs="{'readonly': [('state', 'in', ['done', 'cancel'])]}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
