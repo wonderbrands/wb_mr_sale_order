@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <record id="group_mr_wms_manager" model="res.groups">
-        <field name="name">Permitir editar M&amp;R en WMS</field>
+        <field name="name">Restringir edición M&amp;R en WMS (Solo Lectura)</field>
     </record>
 </odoo>

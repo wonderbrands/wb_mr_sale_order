@@ -6,4 +6,4 @@ class SaleOrder(models.Model):
     data_mr_wms = fields.Selection([
         ('S', 'S'),
         ('N', 'N')
-    ], string='¿M&R en WMS?', default=False, help="Seleccione si aplica para M&R en el sistema WMS", copy=False)
+    ], string='¿M&R en WMS?', help="Seleccione si aplica para M&R en el sistema WMS", copy=False, default=False)

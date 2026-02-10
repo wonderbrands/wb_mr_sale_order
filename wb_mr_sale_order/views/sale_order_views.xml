@@ -8,11 +8,11 @@
             <xpath expr="//field[@name='payment_term_id']" position="after">
                 <field name="data_mr_wms"
                        groups="!wb_mr_sale_order.group_mr_wms_manager"
-                       readonly="1"/>
+                       attrs="{'readonly': [('state', 'in', ['done', 'cancel'])]}"/>
 
                 <field name="data_mr_wms"
                        groups="wb_mr_sale_order.group_mr_wms_manager"
-                       attrs="{'readonly': [('state', 'in', ['done', 'cancel'])]}"/>
+                       readonly="1"/>
             </xpath>
         </field>
     </record>
